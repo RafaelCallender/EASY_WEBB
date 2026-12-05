@@ -1,0 +1,283 @@
+
+:root {
+    --bg: #080d16;
+    --panel: #101a29;
+    --input: #091321;
+    --cyan: #00d9ff;
+    --text: #e6f1fa;
+    --muted: #8195a9;
+    --border: #23364b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* DASHBOARD */
+
+.science-dashboard {
+    min-height: 100vh;
+    padding: 15px;
+    background:
+        radial-gradient(ellipse at top right, #07304a40, transparent 45%),
+        var(--bg);
+}
+
+.science-header,
+.science-main,
+footer {
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* HEADER */
+
+.science-header {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand > span {
+    font-size: 30px;
+    color: var(--cyan);
+}
+
+.brand h1 {
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.brand small {
+    font-size: 9px;
+    color: var(--muted);
+    letter-spacing: 2px;
+}
+
+.system-status {
+    color: #00e6a0;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.system-status span {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #00e6a0;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+/* HEADING */
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.page-heading h2 {
+    font-size: 23px;
+    margin: 0 0 5px;
+}
+
+.page-heading p {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 0;
+}
+
+.heading-icon {
+    font-size: 35px;
+    color: var(--cyan);
+    opacity: .7;
+}
+
+/* PANELS */
+
+.control-panel,
+.output-panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 15px;
+}
+
+.panel-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--cyan);
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 15px;
+}
+
+.result-status {
+    color: #00e6a0;
+    font-size: 9px;
+}
+
+/* CONTROLS */
+
+.control-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.contact-card label {
+    display: block;
+    font-size: 11px;
+    color: #a9bdce;
+    margin-bottom: 7px;
+}
+
+.form-control {
+    width: 100%;
+    height: 39px;
+    padding: 0 11px;
+    background: var(--input);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: white;
+    font-size: 12px;
+    outline: none;
+    transition: .2s;
+}
+
+.form-control:focus {
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 2px #00d9ff18;
+}
+
+/* BUTTONS */
+
+.button-container {
+    display: flex;
+    gap: 9px;
+    margin-top: 15px;
+}
+
+.button-container button {
+    height: 36px;
+    padding: 0 20px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-primary {
+    background: #087fa5;
+    border: 1px solid var(--cyan);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #00a6cc;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: #a9bdce;
+}
+
+.btn-secondary:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
+/* RESULTS */
+
+.science-result {
+    margin: 0;
+    padding: 12px;
+    background: var(--input);
+    border: 1px solid #1c354b;
+    border-radius: 6px;
+    color: #bceeff;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.empty-state {
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--muted);
+}
+
+.empty-state span {
+    font-size: 30px;
+    color: var(--cyan);
+}
+
+.empty-state p {
+    font-size: 12px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 15px 0;
+    margin-top: 25px;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    .control-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .science-dashboard {
+        padding: 10px;
+    }
+
+    .page-heading h2 {
+        font-size: 20px;
+    }
+
+    .control-panel,
+    .output-panel {
+        padding: 12px;
+    }
+}

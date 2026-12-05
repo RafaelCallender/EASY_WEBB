@@ -1,0 +1,116 @@
+
+/* ELEMENT DETAILS CARD */
+
+.element-card {
+    width: 100%;
+    max-width: 450px;
+    margin: 18px auto;
+    padding: 18px;
+    background: #101b2b;
+    border: 1px solid #328acb;
+    border-radius: 14px;
+    box-shadow: 0 5px 22px #0005;
+    color: #eaf5ff;
+}
+
+/* ELEMENT HEADER */
+
+.element-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.element-symbol {
+    width: 72px;
+    height: 72px;
+    min-width: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #087fba, #2358a5);
+    border-radius: 12px;
+    box-shadow: 0 0 18px #168de544;
+}
+
+.element-symbol span {
+    font-size: 34px;
+    font-weight: bold;
+    color: white;
+}
+
+.element-heading h2 {
+    margin: 0;
+    font-size: 23px;
+    color: #ffffff;
+}
+
+.element-heading p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    color: #62bdf1;
+}
+
+/* DIVIDER */
+
+.element-divider {
+    height: 1px;
+    background: #29445e;
+    margin: 17px 0;
+}
+
+/* PROPERTY ROWS */
+
+.element-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.element-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 11px 5px;
+    border-bottom: 1px solid #203247;
+}
+
+.element-row:last-child {
+    border-bottom: none;
+}
+
+.element-row span {
+    color: #9db4c9;
+    font-size: 13px;
+}
+
+.element-row strong {
+    color: #ffffff;
+    font-size: 14px;
+    text-align: right;
+}
+
+/* MOBILE */
+
+@media(max-width: 480px) {
+
+    .element-card {
+        padding: 14px;
+    }
+
+    .element-symbol {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+    }
+
+    .element-heading h2 {
+        font-size: 20px;
+    }
+
+    .element-row span,
+    .element-row strong {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,120 @@
+﻿@page
+@model EASYPROJECT01.EASY_WEBB.Pages.SCIENCE_VIEW.SCIENCE_SELECTION_VIEW.Science_Selection_View01
+@{
+    Layout = null;
+}
+<!-- LINK TO YOUR CSS -->
+
+<link href="@Url.Content(Model.css01)" rel="stylesheet" />
+<link href="@Url.Content(Model.science_cs01)" rel="stylesheet" />
+<div class="halftone">
+    <h1>EASY CALLENDER</h1>
+    <div class="tagline">
+        💥 Easy callender projects 💥
+    </div>
+    <form method="post">
+   
+        <div class="contact-card">
+            <label>@Model.Science_View_M01.Pickerlabel01</label>
+            <select asp-for="Science_View_M01.SelectedProject" asp-items="Model.Science_View_M01.ProjectOptions"
+                    class="form-control" onchange="this.form.submit()">
+                <option value="">--@Model.Science_View_M01.Pickerlabel01--</option>
+            </select>
+        </div>
+     
+        @if (Model.Science_View_M01.ShowInput01)
+        {
+            <div class="contact-card">
+                <label>@Model.Science_View_M01.label01</label>
+                <input asp-for="Science_View_M01.input01" />
+            </div>
+        }
+
+        @if (Model.Science_View_M01.ShowInput02)
+        {
+            <div class="contact-card">
+                <label>@Model.Science_View_M01.Pickerlabel02</label>
+                <select asp-for="Science_View_M01.SelectedProject01" asp-items="Model.Science_View_M01.ProjectOptions01"
+                        class="form-control">
+                    <option value="">@Model.Science_View_M01.Pickerlabel02</option>
+                </select>
+            </div>
+        }
+        @if (Model.Science_View_M01.ShowInput03)
+        {
+            <div class="element-card">
+
+                <div class="element-header">
+
+                    <div class="element-symbol">
+                        <span>@Model.Science_View_M01.element_symboles</span>
+                    </div>
+
+                    <div class="element-heading">
+                        <h2>@Model.Science_View_M01.element_name</h2>
+                        <p>Atomic Number @Model.Science_View_M01.atomic_number</p>
+                    </div>
+
+                </div>
+
+                <div class="element-divider"></div>
+
+                <div class="element-details">
+
+                    <div class="element-row">
+                        <span>Element Name</span>
+                        <strong>@Model.Science_View_M01.element_name</strong>
+                    </div>
+
+                    <div class="element-row">
+                        <span>Symbol</span>
+                        <strong>@Model.Science_View_M01.element_symboles</strong>
+                    </div>
+
+                    <div class="element-row">
+                        <span>Atomic Number</span>
+                        <strong>@Model.Science_View_M01.atomic_number</strong>
+                    </div>
+
+                    <div class="element-row">
+                        <span>Atomic Mass</span>
+                        <strong>@Model.Science_View_M01.atomic_mass</strong>
+                    </div>
+
+                    <div class="element-row">
+                        <span>Electrons</span>
+                        <strong>@Model.Science_View_M01.electons</strong>
+                    </div>
+
+                    <div class="element-row">
+                        <span>Protons</span>
+                        <strong>@Model.Science_View_M01.protons</strong>
+                    </div>
+
+                    <div class="element-row">
+                        <span>Neutrons</span>
+                        <strong>@Model.Science_View_M01.neutrons</strong>
+                    </div>
+
+                </div>
+
+            </div>
+        }
+
+        <div class="status-label">
+            @Model.Science_View_M01.StatusMessage01
+        </div>
+        <div class="cta">
+            <button type="submit" asp-page-handler="ok">
+                ⚡ OK ⚡
+            </button>
+        </div>
+        <div class="cta">
+            <button type="submit" asp-page-handler="back" formnovalidate>
+                ⚡ BACK ⚡
+            </button>
+        </div>
+    </form>
+    <footer>
+        © 2026 EASY CALLENDER
+    </footer>
